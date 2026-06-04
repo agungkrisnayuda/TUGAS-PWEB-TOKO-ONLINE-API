@@ -1,4 +1,4 @@
-# Buat file README.md
+
 cat > README.md << 'EOF'
 # Toko Online API
 
