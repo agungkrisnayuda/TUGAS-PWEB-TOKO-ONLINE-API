@@ -1,5 +1,7 @@
+I Komang Gede Agung Krisna Yuda Kurniawan
+2401010030
+Sistem Informasi
 
-cat > README.md << 'EOF'
 # Toko Online API
 
 RESTful API Toko Online menggunakan Laravel & Sanctum
